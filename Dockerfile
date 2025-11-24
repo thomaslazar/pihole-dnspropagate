@@ -16,7 +16,7 @@ RUN dotnet publish ./src/PiholeDnsPropagate.Worker/PiholeDnsPropagate.Worker.csp
     /p:UseAppHost=false
 
 # Runtime stage
-FROM mcr.microsoft.com/dotnet/runtime:9.0
+FROM mcr.microsoft.com/dotnet/runtime:10.0
 WORKDIR /app
 
 ENV ASPNETCORE_URLS=http://+:8080 \
