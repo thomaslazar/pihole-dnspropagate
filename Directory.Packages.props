@@ -4,7 +4,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="Flurl.Http" Version="4.0.2" />
-    <PackageVersion Include="Polly" Version="8.6.4" />
+    <PackageVersion Include="Polly" Version="8.6.5" />
     <PackageVersion Include="SharpCompress" Version="0.41.0" />
     <PackageVersion Include="Tomlyn" Version="0.19.0" />
     <PackageVersion Include="Cronos" Version="0.11.1" />
